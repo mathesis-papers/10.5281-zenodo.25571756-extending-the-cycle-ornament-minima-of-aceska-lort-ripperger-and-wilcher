@@ -1,0 +1,303 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Cycle ornaments; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Extending the cycle ornament minima of\\
+Aceska, Lort, Ripperger and Wilcher}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend the four-node minimum of Aceska, Lort, Ripperger and
+Wilcher (6 November 2026, arXiv:2611.10196v1, Corollary~2.9)
+and answer their Questions~1.9 and~1.10 (\S1.2, p.~4) for squares
+and for equal cycle and node counts. Fix a labeled difference
+distance magic oriented base of order at least $s\ge1$.
+Under unshifted attachment, $s$ nodes require at least $s$ squares,
+and $s$ cycles at $s$ nodes require common length at least four.
+We attain both bounds by pairing opposite labels and exclude triangles
+by a sum estimate. At the square minimum we characterize the possible
+attachment sets and give sharp bounds on sums of their largest labels.
+\end{abstract}
+
+\section{Two minima for cycle ornaments}
+Write $p\vec C_L$ for $p$ disjoint directed cycles of length $L$.
+Aceska, Lort, Ripperger and Wilcher pose two questions
+\cite[\S1.2, p.~4]{questions}.
+\begin{quote}
+\textbf{Question 1.9.} ``Given integers $L\ge3$ and $s\ge1$, what is the
+minimal $p$ such that $p\vec C_L$ is an $s$-node ornament?''
+
+\smallskip
+\textbf{Question 1.10.} ``Given positive integers $p$ and $s$, what is
+the minimal value of $L$ such that $p\vec C_L$ is an $s$-node ornament?''
+\end{quote}
+We obtain $p_{\min}=s$ for $L=4$ and $L_{\min}=4$ for $p=s$.
+The constructions in \cite[Proposition~2.7 and Corollary~2.9]{questions}
+use $1,3,5,7,9,11$ for six squares and $1,2,3,6$ for four.
+We can use the first $s$ labels.
+
+\paragraph{Attachment rule.}
+Fix a finite simple oriented graph labeled bijectively by $1,\ldots,n$.
+Weight means incoming minus outgoing label sum. The base has weight
+zero everywhere, as required for a difference distance magic labeling
+\cite{ddm,questions}. Keep its labels and distribute $n+1,\ldots,n+pL$
+bijectively over the cycles \cite[p.~4]{ornaments}.
+A cycle vertex $v$ with label $h(v)$ has internal weight $w(v)$ equal
+to its predecessor's label minus its successor's, hence nonzero.
+
+In the unshifted weighted sum \cite[Definition~5.2 and Theorem~5.3]{sum},
+a vertex of weight $k>0$ sends an arc to base label $k$ and one of
+weight $-k$ receives an arc from it. This requires $k\le n$ and
+cancels the cycle weights. Base label $k$ retains weight zero exactly when
+\begin{equation}\label{bal}
+ \sum_{w(v)=k} h(v)=\sum_{w(v)=-k} h(v).
+\end{equation}
+This gives an $s$-node ornament \cite[Definition~1.5]{questions} exactly when
+the set of weight magnitudes is an $s$-element subset of
+$\{1,\ldots,n\}$ and \eqref{bal} holds throughout it. A cycle source or sink would have magnitude
+at least $(n+1)+(n+2)>n$, so every admissible cycle is directed.
+
+\newpage
+\section{Which nodes can the squares use?}
+For a positive integer $m$, write $[m]=\{1,\ldots,m\}$. The
+\emph{gap} of a pair of integers is their absolute difference.
+In the language of Skolem-type sequences \cite[pp.~111--113]{skolem},
+a two-fold sequence for a set $S$ of $s$ positive integers pairs
+the positions in $[4s]$ so that each $k\in S$ occurs twice as a gap.
+For instance, $(1,3),(2,4),(5,6),(7,8)$ give $S=\{1,2\}$.
+
+\begin{theorem}\label{pairs}
+Fix a difference distance magic oriented graph of order $n$ with its
+labeling, and a set $S\subseteq [n]$ of $s\ge1$ base labels.
+An unshifted ornament of $p$ directed squares attached at exactly
+$S$ requires $p\ge s$. For $p=s$ it exists if and only if
+$\{1,\ldots,4s\}$ can be partitioned into pairs with each difference
+in $S$ occurring exactly twice. In that case the squares can each
+be made to balance at a single node.
+\end{theorem}
+
+\begin{proof}
+A square with cyclic labels $(a,b,c,d)$ has weights
+$(d-b,a-c,b-d,c-a)$. Thus each opposite pair with gap $k$
+produces one weight $k$ and one weight $-k$ on the \emph{other}
+pair. If just one opposite pair had gap $k$, equation~\eqref{bal}
+would equate two distinct labels. For four cycles, Aceska, Lort and
+Ripperger \cite[Lemma~2.2, pp.~9--10]{ornaments} use equal sign counts
+to obtain four vertices per node. For squares, opposite vertices give
+these equal counts on the fixed base itself.
+
+There are $2p$ opposite pairs and each of the $s$ gaps occurs at
+least twice. Hence $p\ge s$, with exactly two pairs per gap at
+equality. Subtracting $n$ from all labels then gives the required
+partition of $[4s]$.
+
+Conversely, add $n$ to the entries of the partition. For each $k\in S$
+take the two pairs $(a,a+k)$ and $(b,b+k)$ and form the square
+\[
+             (a,b,a+k,b+k).
+\]
+Its weights are $(k,-k,-k,k)$ and $a+(b+k)=b+(a+k)$.
+Thus it balances at $k$ alone. The pairs exhaust all labels.
+\end{proof}
+
+\begin{corollary}\label{sharp}
+Suppose $s\ge1$ directed squares form an unshifted ornament at
+$s$ labels $k_1>\cdots>k_s$ on a labeled difference distance magic
+oriented graph of order $n$. Then
+\[
+      \sum_{i=1}^r k_i\le 2r(2s-r)\qquad(1\le r\le s).
+\]
+In particular the total is at most $2s^2$, with equality precisely
+when every opposite pair straddles the cut after $n+2s$.
+All bounds are attained simultaneously on every such base with
+$n\ge 4s-2$.
+\end{corollary}
+\begin{proof}
+Apply Nordh's density bound \cite[Theorem~6, (2), pp.~3--4]{nordh}
+to the $2r$ largest gaps in Theorem~\ref{pairs}. Twice the displayed sum is the
+sum of their larger endpoints less that of their smaller endpoints.
+It is at most the sum of the last $2r$ positions minus that of the
+first $2r$, namely $2r(4s-2r)$. For $r=s$, equality holds exactly
+when the larger endpoints fill the upper half
+\cite[p.~7]{nordh}.
+
+For each $i=1,\ldots,s$, pair the positions
+\[
+ (2i-1,4s-2i+1)\quad\text{and}\quad (2i,4s-2i+2).
+\]
+These pairs exhaust $[4s]$. Both gaps are $4s-4i+2$, and the first
+$r$ steps use exactly the two extreme blocks of $2r$ positions.
+Theorem~\ref{pairs} now gives the required squares.
+\end{proof}
+
+For two squares the set $\{6,2\}$ attains both bounds.
+The set $\{5,3\}$ also attains the total, via $(1,6),(2,5),(3,8),(4,7)$.
+The set $\{5,4\}$ is impossible even on a larger base.
+
+\newpage
+\section{Attaining both minima}
+\begin{corollary}\label{main}
+Let $p,s\ge1$ be integers. On any fixed labeled difference distance
+magic oriented graph of order $n$, an unshifted ornament of $p$
+directed squares at $s$ nodes exists exactly when $s\le\min\{n,p\}$.
+In every feasible case the attachment labels may be $1,\ldots,s$.
+If the base can vary, the least number of squares is $s$.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{pairs} gives $s\le p$, and $s\le n$ is necessary.
+Conversely, let $s\le\min\{n,p\}$. For $S=[s]$ the pairing in
+Theorem~\ref{pairs} is a two-fold Skolem sequence. Existence in
+all orders is the multiplicity-two case of Baker et al.\
+\cite{baker}, as stated in \cite[Theorem~4, p.~3]{nordh}.
+For explicit constructions see \cite[Tables~5 and~6, p.~113]{skolem}.
+Here is a direct construction by reflection.
+
+Put $r=\lfloor s/2\rfloor$ and $t=s-r$. Split the first $4s$ new
+labels into consecutive blocks of lengths
+\[
+             2r+1,\qquad 2t-1,\qquad 2t,\qquad 2r.
+\]
+Pair the ends of each block and continue inward. A block of length
+$2m+1$ gives the even gaps $2,4,\ldots,2m$ and leaves its center.
+A block of length $2m$ gives the odd gaps $1,3,\ldots,2m-1$.
+The two centers are $n+r+1$ and $n+s+r+1$, so pair them at gap $s$.
+
+If $s=2r$, the odd-length blocks give each positive even gap below $s$
+twice and $s$ once. Both even-length blocks give every positive odd gap
+below $s$. If $s=2r+1$, both odd-length blocks give every positive even
+gap below $s$, and the even-length blocks give the smaller odd gaps twice
+and $s$ once. In either case the center pair supplies the second $s$.
+This includes $s=1$, with block lengths $1,1,2,0$.
+
+Use the two pairs for each $k$ as opposite pairs in the square
+in Theorem~\ref{pairs}. For each of the remaining $p-s$ squares take the next four
+labels $x,x+1,x+2,x+3$ in cyclic order $(x,x+2,x+1,x+3)$.
+Each has gap one and preserves the same set of attachment nodes.
+For a variable base take the edgeless graph on $s$ vertices, which
+has zero weights with any bijective labeling by $[s]$.
+\end{proof}
+
+For example, when $s=3$ the blocks have lengths $3,3,4,2$.
+Subtracting $n$ from each label, the three squares in order of gap are
+$(8,11,9,12)$, $(1,4,3,6)$ and $(7,2,10,5)$.
+
+\begin{corollary}\label{diag}
+Let $s\ge1$ be an integer. On any labeled difference distance magic
+oriented graph of order $n\ge s$, the least common length $L\ge3$
+of $s$ directed cycles forming an unshifted $s$-node ornament is four.
+\end{corollary}
+\begin{proof}
+Corollary~\ref{main} supplies the squares. Suppose $s$ triangles work.
+Group their $3s$ vertices by weight magnitude. Each of the $s$ groups
+uses both signs by positivity and \eqref{bal}. Two distinct labels
+cannot balance. Thus all groups have size three and in each one a label
+equals the sum of the other two, as in the four-node argument of
+\cite[Corollary~2.9, p.~12]{questions}.
+
+The $s$ labels on the singleton sides must sum to half the total.
+Even twice the sum of the largest $s$ falls short, since
+\[
+ \sum_{j=1}^{3s}(n+j)-2\sum_{j=2s+1}^{3s}(n+j)
+ =sn+\frac{3s(3s+1)}2-s(5s+1)
+ =\frac{s(2n-s+1)}2>0.
+\]
+\end{proof}
+
+\newpage
+\paragraph{The role of the base order.}
+If $a+b=c$, the three differences of $\{0,a,c\}$ are $a,b,c$.
+The calculation in Corollary~\ref{diag} recovers the necessary
+condition $s\ge 2(n+1)-1$ for partitioning the integers from
+$n+1$ to $n+3s$ into $s$ difference triples
+\cite[Problem~I and Proposition~1(i), pp.~1--2]{bbg},
+traced there to Bermond, Kotzig and Turgeon \cite{bkt}.
+The starting label matters.
+For instance, $[12]$ splits into $(2,4,6),(1,9,10),(3,8,11),(5,7,12)$.
+
+In this example from \cite[p.~1]{bbg} the interval starts at one.
+In the twelve-label argument of \cite[p.~12]{questions}, four nodes
+require $n\ge4$, so the interval starts at five or higher and the
+obstruction applies. Ma and Zhang \cite[Theorem~1, p.~2]{sibling}
+use the same estimate for two hexagons at four nodes.
+
+\paragraph{Earlier cases.}
+For one node, Aceska et al.\ \cite[Corollary~5.4, p.~17]{sum}
+use label $2p$ when $n\ge2p$. The posing paper gives label $p$
+for $n\ge p$ and rules out all other cycle lengths
+\cite[Proposition~2.5 and Corollary~2.6]{questions}.
+Its Example~2.2 uses two squares at $1,3$. Corollary~\ref{main}
+allows $1,2$ instead. The maximum of four nodes for four squares
+also follows, with a variable base, from \cite[Lemma~2.2]{ornaments}
+and \cite[Corollary~2.9]{questions}.
+
+\paragraph{Formal scope.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/a1253e0780259c461b32a8b95fb3291495a7fc34/D5/S3/Combinatorics/EdgeLabeling/DDMOGSquareDiagonal.lean}{\texttt{square\_ornaments\_and\_diagonal}}
+proves the square count criterion both on a fixed labeled base and with
+the base allowed to vary, and the lower bound $L\ge4$ for $s$ cycles
+and $s$ nodes. Together these give both minima.
+The prescribed labels, the reduction to directed cycles, the pairing
+criterion and the sharp sum bound have written proofs above.
+The Python supplement checks the constructions and the sum bounds on finite ranges.
+
+\begingroup\small\begin{thebibliography}{10}
+\bibitem{questions} R. Aceska, M. Lort, A. Ripperger and Z. Wilcher,
+\emph{Questions of minimality for DDMOGs and cycle ornaments},
+\href{https://arxiv.org/abs/2611.10196v1}{arXiv:2611.10196v1} (2026).
+\bibitem{ornaments} R. Aceska, M. Lort and A. Ripperger,
+\emph{Ornaments and Difference Distance Magic Oriented Graphs},
+\href{https://arxiv.org/abs/2606.16001v3}{arXiv:2606.16001v3} (2026).
+\bibitem{sum} R. Aceska, N. Arcila-Maya, J. Carlson, A. Marr, M. Parnes,
+K. Ryan, H. Schuerger and J. F. Vasquez,
+\emph{New Results on Difference Distance Magic Labelings},
+\href{https://arxiv.org/abs/2601.20492v1}{arXiv:2601.20492v1} (2026).
+\bibitem{ddm} K. Altman, L. Calzado, B. Freyberg, P. Kov\'a\v r, E. Lewis,
+A. Marr, L. Ross and R. Via, \emph{Difference distance magic oriented graphs},
+Res. Math. Sci. \textbf{11} (2024), 67.
+\href{https://doi.org/10.1007/s40687-024-00482-7}{doi:10.1007/s40687-024-00482-7}.
+\bibitem{skolem} A. H. Alkasasbeh, D. Dyer and J. Howell,
+\emph{Graceful Labellings of Variable Windmills Using Skolem-type sequences},
+Ars Combin. \textbf{159} (2024), 109--131.
+\href{https://doi.org/10.61091/ars159-11}{doi:10.61091/ars159-11}.
+\bibitem{nordh} G. Nordh, \emph{Perfect Skolem sets},
+\href{https://arxiv.org/abs/math/0506155v1}{arXiv:math/0506155v1} (2005).
+\bibitem{baker} C. A. Baker, R. J. Nowakowski, N. Shalaby and A. Sharary,
+\emph{$m$-fold and extended $m$-fold Skolem sequences},
+Util. Math. \textbf{45} (1994), 153--167.
+\href{https://zbmath.org/0808.05001}{Zbl 0808.05001}.
+\bibitem{bbg} J. C. Bermond, A. E. Brouwer and A. Germa,
+\emph{Triple systems and associated differences}, Math. Centrum,
+Amsterdam, \href{https://ir.cwi.nl/pub/6623}{ZN 67/76} (1976).
+\bibitem{bkt} J. C. Bermond, A. Kotzig and J. Turgeon,
+\emph{On a combinatorial problem of antennas in radioastronomy},
+Colloq. Math. Soc. J\'anos Bolyai \textbf{18} (1978), 135--149.
+\href{https://zbmath.org/0396.05008}{Zbl 0396.05008}.
+\bibitem{sibling} H. Ma and W. Zhang,
+\emph{Feasible lengths for the two-cycle, four-node ornament problem
+of Aceska, Lort, Ripperger and Wilcher}, Zenodo (2026).
+\href{https://doi.org/10.5281/zenodo.25503262}{doi:10.5281/zenodo.25503262}.
+\end{thebibliography}\endgroup
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

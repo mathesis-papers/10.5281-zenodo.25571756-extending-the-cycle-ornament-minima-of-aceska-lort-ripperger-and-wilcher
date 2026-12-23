@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66933,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "ddeca97f2cbe9ed1726665f83607f3ceecba4a623c644a54092f655a0e8200ba",
+      "sha256": "ddeca97f2cbe9ed1726665f83607f3ceecba4a623c644a54092f655a0e8200ba"
+    },
+    "source": {
+      "bytes": 8530,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "19ffbdd7b2b82c339e96cb8fecb1675a466c0221a588925dd215e4a64be0cfd9",
+      "sha256": "19ffbdd7b2b82c339e96cb8fecb1675a466c0221a588925dd215e4a64be0cfd9"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend the four-node minimum of Aceska, Lort, Ripperger and Wilcher (6 November 2026, arXiv:2611.10196v1, Corollary 2.9) and answer their Questions 1.9 and 1.10 (§1.2, p. 4) for squares and for equal cycle and node counts. Fix a labeled difference distance magic oriented base of order at least s≥1. Under unshifted attachment, s nodes require at least s squares, and s cycles at s nodes require common length at least four. We attain both bounds by pairing opposite labels and exclude triangles by a sum estimate. At the square minimum we characterize the possible attachment sets and give sharp bounds on sums of their largest labels.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "a1253e0780259c461b32a8b95fb3291495a7fc34",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/a1253e0780259c461b32a8b95fb3291495a7fc34/D5/S3/Combinatorics/EdgeLabeling/DDMOGSquareDiagonal.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66933,
+      "sha256": "ddeca97f2cbe9ed1726665f83607f3ceecba4a623c644a54092f655a0e8200ba",
+      "url": "/api/v1/collected-papers/aceska-lort-ripperger-wilcher-square-diagonal/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T15:33:44.875604946Z",
+    "record": "aceska-lort-ripperger-wilcher-square-diagonal",
+    "repository_name": "10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher",
+    "source": {
+      "bytes": 8530,
+      "sha256": "19ffbdd7b2b82c339e96cb8fecb1675a466c0221a588925dd215e4a64be0cfd9",
+      "url": "/api/v1/collected-papers/aceska-lort-ripperger-wilcher-square-diagonal/files/source?version=2"
+    },
+    "title": "Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T15:33:44.875604946Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "aceska-lort-ripperger-wilcher-square-diagonal"
+  }
+}

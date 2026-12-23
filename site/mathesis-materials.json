@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "aceska-lort-ripperger-wilcher-square-diagonal"
+}
