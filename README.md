@@ -5,13 +5,15 @@
 We extend the four-node minimum of Aceska, Lort, Ripperger and Wilcher (6 November 2026, arXiv:2611.10196v1, Corollary 2.9) and answer their Questions 1.9 and 1.10 (§1.2, p. 4) for squares and for equal cycle and node counts. Fix a labeled difference distance magic oriented base of order at least s≥1. Under unshifted attachment, s nodes require at least s squares, and s cycles at s nodes require common length at least four. We attain both bounds by pairing opposite labels and exclude triangles by a sum estimate. At the square minimum we characterize the possible attachment sets and give sharp bounds on sums of their largest labels.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25571757](https://doi.org/10.5281/zenodo.25571757)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25571756](https://doi.org/10.5281/zenodo.25571756)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [aceska-lort-ripperger-wilcher-square-diagonal](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-square-diagonal?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-square-diagonal?version=2
+Haobo Ma, Wenlin Zhang (2026). Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 2. https://doi.org/10.5281/zenodo.25571757
 
 ## Statement progress
 
